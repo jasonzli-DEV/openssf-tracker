@@ -2,19 +2,20 @@
 
 Daily [OpenSSF Criticality Scores](https://github.com/ossf/criticality_score) for all repositories accessible to my GitHub account, including owned, collaborator, and organization repositories. Scores range from **0 to 1** and estimate project importance to the open-source ecosystem.
 
-Updated: **2026-11-28 13:55:16 UTC** · **93/110** repositories scored.
+Updated: **2026-11-29 14:00:23 UTC** · **104/112** repositories scored.
 
 | Repository | Criticality score | Status |
 | --- | ---: | --- |
-| [reviactyl/panel](https://github.com/reviactyl/panel) | 0.49151 | Scored |
+| [reviactyl/panel](https://github.com/reviactyl/panel) | 0.49152 | Scored |
 | [jasonzli-DEV/t3code](https://github.com/jasonzli-DEV/t3code) | 0.46062 | Scored |
-| [reviactyl/agent](https://github.com/reviactyl/agent) | 0.45874 | Scored |
+| [reviactyl/agent](https://github.com/reviactyl/agent) | 0.45880 | Scored |
 | [jasonzli-DEV/minecraft-data](https://github.com/jasonzli-DEV/minecraft-data) | 0.42924 | Scored |
+| [jasonzli-DEV/code](https://github.com/jasonzli-DEV/code) | 0.42660 | Scored |
 | [jasonzli-DEV/mineflayer](https://github.com/jasonzli-DEV/mineflayer) | 0.42090 | Scored |
 | [ClassSMP/Essentials](https://github.com/ClassSMP/Essentials) | 0.37523 | Scored |
 | [reviactyl/headless](https://github.com/reviactyl/headless) | 0.37298 | Scored |
 | [jasonzli-DEV/panel](https://github.com/jasonzli-DEV/panel) | 0.36942 | Scored |
-| [reviactyl/blueprint](https://github.com/reviactyl/blueprint) | 0.36447 | Scored |
+| [reviactyl/blueprint](https://github.com/reviactyl/blueprint) | 0.36366 | Scored |
 | [reviactyl/images](https://github.com/reviactyl/images) | 0.34906 | Scored |
 | [jasonzli-DEV/oss-scanner](https://github.com/jasonzli-DEV/oss-scanner) | 0.34297 | Scored |
 | [reviactyl/whmcs](https://github.com/reviactyl/whmcs) | 0.31496 | Scored |
@@ -22,22 +23,24 @@ Updated: **2026-11-28 13:55:16 UTC** · **93/110** repositories scored.
 | [jasonzli-DEV/2Bored2Tolerate](https://github.com/jasonzli-DEV/2Bored2Tolerate) | 0.29985 | Scored |
 | [reviactyl/sso-panel](https://github.com/reviactyl/sso-panel) | 0.27109 | Scored |
 | [Cybrancee/cybralist](https://github.com/Cybrancee/cybralist) | 0.27030 | Scored |
-| [reviactyl/web](https://github.com/reviactyl/web) | 0.26780 | Scored |
+| [reviactyl/web](https://github.com/reviactyl/web) | 0.26787 | Scored |
 | [reviactyl/installer](https://github.com/reviactyl/installer) | 0.24227 | Scored |
 | [Cybrancee/cybralist-api](https://github.com/Cybrancee/cybralist-api) | 0.23350 | Scored |
 | [jasonzli-DEV/mc-status-widget-for-minecraft](https://github.com/jasonzli-DEV/mc-status-widget-for-minecraft) | 0.22510 | Scored |
 | [Cybrancee/cybralist-js](https://github.com/Cybrancee/cybralist-js) | 0.22297 | Scored |
-| [Automation-Inc/AdPilot](https://github.com/Automation-Inc/AdPilot) | 0.19883 | Scored |
+| [Automation-Inc/AdPilot](https://github.com/Automation-Inc/AdPilot) | 0.19910 | Scored |
 | [Cybrancee/cybralist-py](https://github.com/Cybrancee/cybralist-py) | 0.19780 | Scored |
+| [reviactyl/eggs](https://github.com/reviactyl/eggs) | 0.19683 | Scored |
 | [jasonzli-DEV/Aura](https://github.com/jasonzli-DEV/Aura) | 0.19500 | Scored |
 | [KuroPlus/old-client](https://github.com/KuroPlus/old-client) | 0.19446 | Scored |
 | [jasonzli-DEV/YT-Watchtime](https://github.com/jasonzli-DEV/YT-Watchtime) | 0.19445 | Scored |
 | [reviactyl/.github](https://github.com/reviactyl/.github) | 0.19370 | Scored |
-| [jasonzli-DEV/MinePanel](https://github.com/jasonzli-DEV/MinePanel) | 0.19262 | Scored |
 | [reviactyl/rextstore-prototype](https://github.com/reviactyl/rextstore-prototype) | 0.19233 | Scored |
 | [reviactyl/sponsors-only](https://github.com/reviactyl/sponsors-only) | 0.18961 | Scored |
 | [jasonzli-DEV/MineBot](https://github.com/jasonzli-DEV/MineBot) | 0.18868 | Scored |
 | [reviactyl/revicons](https://github.com/reviactyl/revicons) | 0.18842 | Scored |
+| [jasonzli-DEV/MinePanel](https://github.com/jasonzli-DEV/MinePanel) | 0.18676 | Scored |
+| [jasonzli-DEV/RBR-Bonus-Claimer](https://github.com/jasonzli-DEV/RBR-Bonus-Claimer) | 0.18528 | Scored |
 | [reviactyl/cdn](https://github.com/reviactyl/cdn) | 0.18465 | Scored |
 | [jasonzli-DEV/Wallet-Checker](https://github.com/jasonzli-DEV/Wallet-Checker) | 0.18417 | Scored |
 | [reviactyl/documentation](https://github.com/reviactyl/documentation) | 0.18317 | Scored |
@@ -45,14 +48,16 @@ Updated: **2026-11-28 13:55:16 UTC** · **93/110** repositories scored.
 | [reviactyl/desktop](https://github.com/reviactyl/desktop) | 0.18203 | Scored |
 | [jasonzli-DEV/GD3-Bot](https://github.com/jasonzli-DEV/GD3-Bot) | 0.18033 | Scored |
 | [reviactyl/presets](https://github.com/reviactyl/presets) | 0.17865 | Scored |
+| [jasonzli-DEV/PDS-Bot](https://github.com/jasonzli-DEV/PDS-Bot) | 0.17746 | Scored |
 | [jasonzli-DEV/fortniteLobbyBot](https://github.com/jasonzli-DEV/fortniteLobbyBot) | 0.17714 | Scored |
 | [EnderBit-Hosting/Enderactyl](https://github.com/EnderBit-Hosting/Enderactyl) | 0.17650 | Scored |
-| [KuroPlus/bootstrap](https://github.com/KuroPlus/bootstrap) | 0.17613 | Scored |
-| [KuroPlus/backend](https://github.com/KuroPlus/backend) | 0.17493 | Scored |
+| [KuroPlus/bootstrap](https://github.com/KuroPlus/bootstrap) | 0.17635 | Scored |
+| [KuroPlus/backend](https://github.com/KuroPlus/backend) | 0.17512 | Scored |
 | [EnderBit-Hosting/enderbit](https://github.com/EnderBit-Hosting/enderbit) | 0.16675 | Scored |
 | [reviactyl/vscode-extension](https://github.com/reviactyl/vscode-extension) | 0.16512 | Scored |
 | [jasonzli-DEV/Jesters-Slave](https://github.com/jasonzli-DEV/Jesters-Slave) | 0.16471 | Scored |
 | [jasonzli-DEV/mindbreak](https://github.com/jasonzli-DEV/mindbreak) | 0.16216 | Scored |
+| [jasonzli-DEV/Pterodactyl-Backup](https://github.com/jasonzli-DEV/Pterodactyl-Backup) | 0.16089 | Scored |
 | [jasonzli-DEV/Shard](https://github.com/jasonzli-DEV/Shard) | 0.15994 | Scored |
 | [jasonzli-DEV/messageMe](https://github.com/jasonzli-DEV/messageMe) | 0.15960 | Scored |
 | [jasonzli-DEV/shop-prices](https://github.com/jasonzli-DEV/shop-prices) | 0.15960 | Scored |
@@ -64,10 +69,11 @@ Updated: **2026-11-28 13:55:16 UTC** · **93/110** repositories scored.
 | [xxtfrost/donutbot](https://github.com/xxtfrost/donutbot) | 0.15511 | Scored |
 | [jasonzli-DEV/FreecamMC](https://github.com/jasonzli-DEV/FreecamMC) | 0.15492 | Scored |
 | [jasonzli-DEV/SOL-Trading-Bot](https://github.com/jasonzli-DEV/SOL-Trading-Bot) | 0.15485 | Scored |
-| [jasonzli-DEV/openssf-tracker](https://github.com/jasonzli-DEV/openssf-tracker) | 0.15447 | Scored |
+| [jasonzli-DEV/openssf-tracker](https://github.com/jasonzli-DEV/openssf-tracker) | 0.15458 | Scored |
 | [jasonzli-DEV/Fabric-Tutorial-1.21.X](https://github.com/jasonzli-DEV/Fabric-Tutorial-1.21.X) | 0.15329 | Scored |
 | [jasonzli-DEV/gameCore](https://github.com/jasonzli-DEV/gameCore) | 0.15329 | Scored |
 | [jasonzli-DEV/Autosell](https://github.com/jasonzli-DEV/Autosell) | 0.15255 | Scored |
+| [reviactyl/ExtensionPortingToolKit](https://github.com/reviactyl/ExtensionPortingToolKit) | 0.15214 | Scored |
 | [jasonzli-DEV/Sellbot](https://github.com/jasonzli-DEV/Sellbot) | 0.15143 | Scored |
 | [jasonzli-DEV/Axura-s-Allience-Bot-Issue-Tracker](https://github.com/jasonzli-DEV/Axura-s-Allience-Bot-Issue-Tracker) | 0.15112 | Scored |
 | [jasonzli-DEV/Spawner-Management](https://github.com/jasonzli-DEV/Spawner-Management) | 0.15100 | Scored |
@@ -79,29 +85,31 @@ Updated: **2026-11-28 13:55:16 UTC** · **93/110** repositories scored.
 | [jasonzli-DEV/ServerImporter](https://github.com/jasonzli-DEV/ServerImporter) | 0.14602 | Scored |
 | [reviactyl/benchmarking](https://github.com/reviactyl/benchmarking) | 0.14477 | Scored |
 | [jasonzli-DEV/VeriHook](https://github.com/jasonzli-DEV/VeriHook) | 0.14466 | Scored |
-| [jasonzli-DEV/Scout](https://github.com/jasonzli-DEV/Scout) | 0.14294 | Scored |
+| [jasonzli-DEV/Scout](https://github.com/jasonzli-DEV/Scout) | 0.14278 | Scored |
 | [jasonzli-DEV/Bedrock-Holes](https://github.com/jasonzli-DEV/Bedrock-Holes) | 0.14271 | Scored |
-| [KuroPlus/core](https://github.com/KuroPlus/core) | 0.14037 | Scored |
+| [KuroPlus/core](https://github.com/KuroPlus/core) | 0.14178 | Scored |
+| [jasonzli-DEV/jasonzli.dev](https://github.com/jasonzli-DEV/jasonzli.dev) | 0.14100 | Scored |
 | [jasonzli-DEV/SimpliSure](https://github.com/jasonzli-DEV/SimpliSure) | 0.13933 | Scored |
+| [jasonzli-DEV/codex-roster](https://github.com/jasonzli-DEV/codex-roster) | 0.13831 | Scored |
+| [jasonzli-DEV/MediaBox](https://github.com/jasonzli-DEV/MediaBox) | 0.13816 | Scored |
 | [jasonzli-DEV/jasonzli-DEV](https://github.com/jasonzli-DEV/jasonzli-DEV) | 0.13804 | Scored |
 | [jasonzli-DEV/Scribe](https://github.com/jasonzli-DEV/Scribe) | 0.13686 | Scored |
 | [jasonzli-DEV/BetterErrorsMC](https://github.com/jasonzli-DEV/BetterErrorsMC) | 0.13531 | Scored |
-| [jasonzli-DEV/MediaBox](https://github.com/jasonzli-DEV/MediaBox) | 0.13011 | Scored |
-| [jasonzli-DEV/jasonzli.dev](https://github.com/jasonzli-DEV/jasonzli.dev) | 0.12724 | Scored |
 | [jasonzli-DEV/Brunt](https://github.com/jasonzli-DEV/Brunt) | 0.12461 | Scored |
+| [jasonzli-DEV/codex-add](https://github.com/jasonzli-DEV/codex-add) | 0.12461 | Scored |
 | [jasonzli-DEV/unity-projects-backup](https://github.com/jasonzli-DEV/unity-projects-backup) | 0.12461 | Scored |
 | [jasonzli-DEV/Sealms](https://github.com/jasonzli-DEV/Sealms) | 0.12268 | Scored |
-| [KuroPlus/build](https://github.com/KuroPlus/build) | 0.12200 | Scored |
-| [KuroPlus/api](https://github.com/KuroPlus/api) | 0.11955 | Scored |
+| [KuroPlus/build](https://github.com/KuroPlus/build) | 0.12221 | Scored |
+| [jasonzli-DEV/gim](https://github.com/jasonzli-DEV/gim) | 0.12129 | Scored |
+| [KuroPlus/api](https://github.com/KuroPlus/api) | 0.11980 | Scored |
 | [jasonzli-DEV/Clothes](https://github.com/jasonzli-DEV/Clothes) | 0.11337 | Scored |
+| [jasonzli-DEV/Rocurl](https://github.com/jasonzli-DEV/Rocurl) | 0.11205 | Scored |
+| [jasonzli-DEV/GimBot](https://github.com/jasonzli-DEV/GimBot) | 0.11154 | Scored |
 | [KuroPlus/moderation-bot](https://github.com/KuroPlus/moderation-bot) | 0.11154 | Scored |
 | [jasonzli-DEV/slot-signups](https://github.com/jasonzli-DEV/slot-signups) | 0.04762 | Scored |
 | [jasonzli-DEV/agent-code](https://github.com/jasonzli-DEV/agent-code) | 0.04573 | Scored |
 | [jasonzli-DEV/world-explorer](https://github.com/jasonzli-DEV/world-explorer) | 0.04573 | Scored |
 | [KuroPlus/bot](https://github.com/KuroPlus/bot) | 0.00000 | Scored |
-| [jasonzli-DEV/code](https://github.com/jasonzli-DEV/code) | — | GitHub rate limit reached |
-| [jasonzli-DEV/codex-add](https://github.com/jasonzli-DEV/codex-add) | — | GitHub rate limit reached |
-| [jasonzli-DEV/codex-roster](https://github.com/jasonzli-DEV/codex-roster) | — | GitHub rate limit reached |
 | [jasonzli-DEV/cybrancee-bot-hosting-js](https://github.com/jasonzli-DEV/cybrancee-bot-hosting-js) | — | GitHub rate limit reached |
 | [jasonzli-DEV/D-Drive](https://github.com/jasonzli-DEV/D-Drive) | — | GitHub rate limit reached |
 | [jasonzli-DEV/Drive](https://github.com/jasonzli-DEV/Drive) | — | OpenSSF contributor lookup failed |
@@ -110,12 +118,6 @@ Updated: **2026-11-28 13:55:16 UTC** · **93/110** repositories scored.
 | [jasonzli-DEV/jasonzli-dev.github.io](https://github.com/jasonzli-DEV/jasonzli-dev.github.io) | — | OpenSSF contributor lookup failed |
 | [jasonzli-DEV/MCPlugins](https://github.com/jasonzli-DEV/MCPlugins) | — | OpenSSF contributor lookup failed |
 | [jasonzli-DEV/mossBot](https://github.com/jasonzli-DEV/mossBot) | — | OpenSSF contributor lookup failed |
-| [jasonzli-DEV/PDS-Bot](https://github.com/jasonzli-DEV/PDS-Bot) | — | GitHub rate limit reached |
-| [jasonzli-DEV/Pterodactyl-Backup](https://github.com/jasonzli-DEV/Pterodactyl-Backup) | — | GitHub rate limit reached |
-| [jasonzli-DEV/RBR-Bonus-Claimer](https://github.com/jasonzli-DEV/RBR-Bonus-Claimer) | — | GitHub rate limit reached |
-| [jasonzli-DEV/Rocurl](https://github.com/jasonzli-DEV/Rocurl) | — | GitHub rate limit reached |
-| [reviactyl/eggs](https://github.com/reviactyl/eggs) | — | GitHub rate limit reached |
-| [reviactyl/ExtensionPortingToolKit](https://github.com/reviactyl/ExtensionPortingToolKit) | — | GitHub rate limit reached |
 
 <details>
 <summary>How this tracker works</summary>

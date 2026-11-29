@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 13:55:16 UTC",
+  "updated_at": "2026-11-29 14:00:23 UTC",
   "criticality_score_version": "v2.0.4",
   "repositories": [
     {
       "repository": "Automation-Inc/AdPilot",
       "url": "https://github.com/Automation-Inc/AdPilot",
-      "score": 0.19883,
+      "score": 0.1991,
       "status": "Scored"
     },
     {
@@ -125,20 +125,20 @@
     {
       "repository": "jasonzli-DEV/code",
       "url": "https://github.com/jasonzli-DEV/code",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.4266,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/codex-add",
       "url": "https://github.com/jasonzli-DEV/codex-add",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.12461,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/codex-roster",
       "url": "https://github.com/jasonzli-DEV/codex-roster",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.13831,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/cybrancee-bot-hosting-js",
@@ -213,6 +213,18 @@
       "status": "Scored"
     },
     {
+      "repository": "jasonzli-DEV/gim",
+      "url": "https://github.com/jasonzli-DEV/gim",
+      "score": 0.12129,
+      "status": "Scored"
+    },
+    {
+      "repository": "jasonzli-DEV/GimBot",
+      "url": "https://github.com/jasonzli-DEV/GimBot",
+      "score": 0.11154,
+      "status": "Scored"
+    },
+    {
       "repository": "jasonzli-DEV/jasonzli-DEV",
       "url": "https://github.com/jasonzli-DEV/jasonzli-DEV",
       "score": 0.13804,
@@ -227,7 +239,7 @@
     {
       "repository": "jasonzli-DEV/jasonzli.dev",
       "url": "https://github.com/jasonzli-DEV/jasonzli.dev",
-      "score": 0.12724,
+      "score": 0.141,
       "status": "Scored"
     },
     {
@@ -251,7 +263,7 @@
     {
       "repository": "jasonzli-DEV/MediaBox",
       "url": "https://github.com/jasonzli-DEV/MediaBox",
-      "score": 0.13011,
+      "score": 0.13816,
       "status": "Scored"
     },
     {
@@ -287,7 +299,7 @@
     {
       "repository": "jasonzli-DEV/MinePanel",
       "url": "https://github.com/jasonzli-DEV/MinePanel",
-      "score": 0.19262,
+      "score": 0.18676,
       "status": "Scored"
     },
     {
@@ -299,7 +311,7 @@
     {
       "repository": "jasonzli-DEV/openssf-tracker",
       "url": "https://github.com/jasonzli-DEV/openssf-tracker",
-      "score": 0.15447,
+      "score": 0.15458,
       "status": "Scored"
     },
     {
@@ -323,31 +335,31 @@
     {
       "repository": "jasonzli-DEV/PDS-Bot",
       "url": "https://github.com/jasonzli-DEV/PDS-Bot",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.17746,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/Pterodactyl-Backup",
       "url": "https://github.com/jasonzli-DEV/Pterodactyl-Backup",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.16089,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/RBR-Bonus-Claimer",
       "url": "https://github.com/jasonzli-DEV/RBR-Bonus-Claimer",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.18528,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/Rocurl",
       "url": "https://github.com/jasonzli-DEV/Rocurl",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.11205,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/Scout",
       "url": "https://github.com/jasonzli-DEV/Scout",
-      "score": 0.14294,
+      "score": 0.14278,
       "status": "Scored"
     },
     {
@@ -479,19 +491,19 @@
     {
       "repository": "KuroPlus/api",
       "url": "https://github.com/KuroPlus/api",
-      "score": 0.11955,
+      "score": 0.1198,
       "status": "Scored"
     },
     {
       "repository": "KuroPlus/backend",
       "url": "https://github.com/KuroPlus/backend",
-      "score": 0.17493,
+      "score": 0.17512,
       "status": "Scored"
     },
     {
       "repository": "KuroPlus/bootstrap",
       "url": "https://github.com/KuroPlus/bootstrap",
-      "score": 0.17613,
+      "score": 0.17635,
       "status": "Scored"
     },
     {
@@ -503,13 +515,13 @@
     {
       "repository": "KuroPlus/build",
       "url": "https://github.com/KuroPlus/build",
-      "score": 0.122,
+      "score": 0.12221,
       "status": "Scored"
     },
     {
       "repository": "KuroPlus/core",
       "url": "https://github.com/KuroPlus/core",
-      "score": 0.14037,
+      "score": 0.14178,
       "status": "Scored"
     },
     {
@@ -539,7 +551,7 @@
     {
       "repository": "reviactyl/agent",
       "url": "https://github.com/reviactyl/agent",
-      "score": 0.45874,
+      "score": 0.4588,
       "status": "Scored"
     },
     {
@@ -551,7 +563,7 @@
     {
       "repository": "reviactyl/blueprint",
       "url": "https://github.com/reviactyl/blueprint",
-      "score": 0.36447,
+      "score": 0.36366,
       "status": "Scored"
     },
     {
@@ -575,14 +587,14 @@
     {
       "repository": "reviactyl/eggs",
       "url": "https://github.com/reviactyl/eggs",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.19683,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/ExtensionPortingToolKit",
       "url": "https://github.com/reviactyl/ExtensionPortingToolKit",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.15214,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/headless",
@@ -605,7 +617,7 @@
     {
       "repository": "reviactyl/panel",
       "url": "https://github.com/reviactyl/panel",
-      "score": 0.49151,
+      "score": 0.49152,
       "status": "Scored"
     },
     {
@@ -647,7 +659,7 @@
     {
       "repository": "reviactyl/web",
       "url": "https://github.com/reviactyl/web",
-      "score": 0.2678,
+      "score": 0.26787,
       "status": "Scored"
     },
     {
