@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-18 11:00:06 UTC",
+  "updated_at": "2026-12-19 10:31:25 UTC",
   "criticality_score_version": "v2.0.4",
   "repositories": [
+    {
+      "repository": "altare-global/console",
+      "url": "https://github.com/altare-global/console",
+      "score": 0.14339,
+      "status": "Scored"
+    },
+    {
+      "repository": "altare-global/discord-bot",
+      "url": "https://github.com/altare-global/discord-bot",
+      "score": 0.16363,
+      "status": "Scored"
+    },
+    {
+      "repository": "altare-global/panel",
+      "url": "https://github.com/altare-global/panel",
+      "score": 0.11128,
+      "status": "Scored"
+    },
+    {
+      "repository": "altare-global/support-bot",
+      "url": "https://github.com/altare-global/support-bot",
+      "score": 0.12243,
+      "status": "Scored"
+    },
+    {
+      "repository": "altare-global/wings",
+      "url": "https://github.com/altare-global/wings",
+      "score": 0.11128,
+      "status": "Scored"
+    },
     {
       "repository": "Automation-Inc/AdPilot",
       "url": "https://github.com/Automation-Inc/AdPilot",
@@ -53,13 +83,13 @@
     {
       "repository": "EnderBit-Hosting/enderbit",
       "url": "https://github.com/EnderBit-Hosting/enderbit",
-      "score": 0.16812,
+      "score": 0.16795,
       "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/2Bored2Tolerate",
       "url": "https://github.com/jasonzli-DEV/2Bored2Tolerate",
-      "score": 0.29968,
+      "score": 0.29989,
       "status": "Scored"
     },
     {
@@ -89,8 +119,8 @@
     {
       "repository": "jasonzli-DEV/Bedrock-Holes",
       "url": "https://github.com/jasonzli-DEV/Bedrock-Holes",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.15631,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/BetterErrorsMC",
@@ -131,14 +161,14 @@
     {
       "repository": "jasonzli-DEV/code",
       "url": "https://github.com/jasonzli-DEV/code",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.42639,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/codex-add",
       "url": "https://github.com/jasonzli-DEV/codex-add",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.12461,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/codex-roster",
@@ -245,20 +275,20 @@
     {
       "repository": "jasonzli-DEV/jasonzli.dev",
       "url": "https://github.com/jasonzli-DEV/jasonzli.dev",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.14505,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/Jesters-Slave",
       "url": "https://github.com/jasonzli-DEV/Jesters-Slave",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.16471,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/mc-status-widget-for-minecraft",
       "url": "https://github.com/jasonzli-DEV/mc-status-widget-for-minecraft",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.22529,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/MCPlugins",
@@ -269,32 +299,32 @@
     {
       "repository": "jasonzli-DEV/MediaBox",
       "url": "https://github.com/jasonzli-DEV/MediaBox",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.138,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/messageMe",
       "url": "https://github.com/jasonzli-DEV/messageMe",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.16089,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/mindbreak",
       "url": "https://github.com/jasonzli-DEV/mindbreak",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.16505,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/MineBot",
       "url": "https://github.com/jasonzli-DEV/MineBot",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.1891,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/minecraft-data",
       "url": "https://github.com/jasonzli-DEV/minecraft-data",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.42812,
+      "status": "Scored"
     },
     {
       "repository": "jasonzli-DEV/mineflayer",
@@ -305,8 +335,8 @@
     {
       "repository": "jasonzli-DEV/MinePanel",
       "url": "https://github.com/jasonzli-DEV/MinePanel",
-      "score": 0.18632,
-      "status": "Scored"
+      "score": null,
+      "status": "GitHub rate limit reached"
     },
     {
       "repository": "jasonzli-DEV/mossBot",
@@ -317,8 +347,8 @@
     {
       "repository": "jasonzli-DEV/openssf-tracker",
       "url": "https://github.com/jasonzli-DEV/openssf-tracker",
-      "score": 0.16201,
-      "status": "Scored"
+      "score": null,
+      "status": "GitHub rate limit reached"
     },
     {
       "repository": "jasonzli-DEV/oss-scanner",
@@ -413,7 +443,7 @@
     {
       "repository": "jasonzli-DEV/Shard",
       "url": "https://github.com/jasonzli-DEV/Shard",
-      "score": 0.15977,
+      "score": 0.16283,
       "status": "Scored"
     },
     {
@@ -467,8 +497,8 @@
     {
       "repository": "jasonzli-DEV/VeriHook",
       "url": "https://github.com/jasonzli-DEV/VeriHook",
-      "score": 0.14811,
-      "status": "Scored"
+      "score": null,
+      "status": "GitHub rate limit reached"
     },
     {
       "repository": "jasonzli-DEV/VersionChanger",
@@ -503,7 +533,7 @@
     {
       "repository": "KuroPlus/backend",
       "url": "https://github.com/KuroPlus/backend",
-      "score": 0.18994,
+      "score": 0.19042,
       "status": "Scored"
     },
     {
@@ -527,7 +557,7 @@
     {
       "repository": "KuroPlus/core",
       "url": "https://github.com/KuroPlus/core",
-      "score": 0.19229,
+      "score": 0.19866,
       "status": "Scored"
     },
     {
@@ -539,13 +569,13 @@
     {
       "repository": "KuroPlus/old-client",
       "url": "https://github.com/KuroPlus/old-client",
-      "score": 0.20822,
+      "score": 0.20806,
       "status": "Scored"
     },
     {
       "repository": "KuroPlus/web",
       "url": "https://github.com/KuroPlus/web",
-      "score": 0.20064,
+      "score": 0.20078,
       "status": "Scored"
     },
     {
@@ -557,32 +587,32 @@
     {
       "repository": "reviactyl/agent",
       "url": "https://github.com/reviactyl/agent",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.461,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/benchmarking",
       "url": "https://github.com/reviactyl/benchmarking",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.14839,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/BluePort",
       "url": "https://github.com/reviactyl/BluePort",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.3322,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/blueprint",
       "url": "https://github.com/reviactyl/blueprint",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.35998,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/cdn",
       "url": "https://github.com/reviactyl/cdn",
-      "score": null,
-      "status": "GitHub rate limit reached"
+      "score": 0.18674,
+      "status": "Scored"
     },
     {
       "repository": "reviactyl/desktop",
@@ -605,20 +635,20 @@
     {
       "repository": "reviactyl/ExtensionPortingKit",
       "url": "https://github.com/reviactyl/ExtensionPortingKit",
-      "score": 0.16003,
-      "status": "Scored"
+      "score": null,
+      "status": "GitHub rate limit reached"
     },
     {
       "repository": "reviactyl/headless",
       "url": "https://github.com/reviactyl/headless",
-      "score": 0.37789,
-      "status": "Scored"
+      "score": null,
+      "status": "GitHub rate limit reached"
     },
     {
       "repository": "reviactyl/images",
       "url": "https://github.com/reviactyl/images",
-      "score": 0.34914,
-      "status": "Scored"
+      "score": null,
+      "status": "GitHub rate limit reached"
     },
     {
       "repository": "reviactyl/installer",
@@ -629,7 +659,7 @@
     {
       "repository": "reviactyl/panel",
       "url": "https://github.com/reviactyl/panel",
-      "score": 0.49487,
+      "score": 0.49809,
       "status": "Scored"
     },
     {
